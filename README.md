@@ -1,5 +1,9 @@
 # Codex Usage Tray
 
+[![Tests](https://github.com/lbudzynowski/codex-usage-tray/actions/workflows/tests.yml/badge.svg)](https://github.com/lbudzynowski/codex-usage-tray/actions/workflows/tests.yml)
+[![Latest release](https://img.shields.io/github/v/release/lbudzynowski/codex-usage-tray)](https://github.com/lbudzynowski/codex-usage-tray/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Unofficial Ubuntu GNOME tray indicator for OpenAI Codex usage limits.
 
 Codex Usage Tray reads rate-limit information from the local Codex app-server
@@ -49,7 +53,7 @@ restart.
 
 ## Installation
 
-Download the latest `.deb` package from GitHub Releases and install it with:
+Download the latest `.deb` package from [GitHub Releases](https://github.com/lbudzynowski/codex-usage-tray/releases/latest) and install it with:
 
     sudo apt install ./codex-usage-tray_0.2.1_all.deb
 
