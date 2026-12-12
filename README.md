@@ -53,13 +53,15 @@ restart.
 
 ## Installation
 
-Download the latest `.deb` package from [GitHub Releases](https://github.com/lbudzynowski/codex-usage-tray/releases/latest) and install it with:
+On the [GitHub Releases](https://github.com/lbudzynowski/codex-usage-tray/releases/latest) page, download both the `.deb` package and its matching `.deb.sha256` file from the same release. Save them in the same directory without renaming them. For version 0.2.1, verify the download from that directory:
+
+    sha256sum --check codex-usage-tray_0.2.1_all.deb.sha256
+
+Install only if the check reports `codex-usage-tray_0.2.1_all.deb: OK`:
 
     sudo apt install ./codex-usage-tray_0.2.1_all.deb
 
-To upgrade from a downloaded package, run the same command with the new file:
-
-    sudo apt install ./codex-usage-tray_0.2.1_all.deb
+Use the same steps to upgrade, substituting the filenames for the new version.
 
 Start the application immediately with:
 
