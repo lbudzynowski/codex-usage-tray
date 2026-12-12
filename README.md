@@ -51,6 +51,13 @@ reported by Codex. After successful authentication, Codex Usage Tray reads the
 account again and refreshes usage limits immediately, without requiring a
 restart.
 
+### Signed-out menu (historical demo)
+
+![Codex Usage Tray v0.1.1 menu showing the signed-out state and the Sign in, Refresh, and Quit actions](docs/images/signed-out-demo-v0.1.1.png)
+
+*Actual v0.1.1 screenshot using an empty Codex profile, cropped to the tray menu.
+The current release also includes Remote Control controls not shown here.*
+
 ## Installation
 
 On the [GitHub Releases](https://github.com/lbudzynowski/codex-usage-tray/releases/latest) page, download both the `.deb` package and its matching `.deb.sha256` file from the same release. Save them in the same directory without renaming them. For version 0.2.1, verify the download from that directory:
